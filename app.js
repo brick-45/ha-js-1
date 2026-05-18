@@ -28,4 +28,4 @@ let userName = prompt(massage);
 
 alert(typeof userName);
 
-confirm("Ви дійсно хочете покинути сторінку?")
+confirm("Ви дійсно хочете покинути сторінку?");
